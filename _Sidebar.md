@@ -1,7 +1,7 @@
 **Use cases**
 * [[Use case diagram]]
-* [[Logout]]
 * [[Sign In]]
+* [[Logout]]
 * [[View user details]]
 * [[Edit user details]]
 
