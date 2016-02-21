@@ -3,4 +3,5 @@
 * [[Logout]]
 * [[Sign In]]
 * [[View user details]]
+* [[Edit user details]]
 
