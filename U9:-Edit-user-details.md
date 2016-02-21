@@ -1,4 +1,4 @@
-## U9: Edit user details
+##  Edit user details
 * Extends: View user details
 * Preconditions: authorized logged in user 
 * Steps:
