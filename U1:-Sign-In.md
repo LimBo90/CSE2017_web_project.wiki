@@ -1,4 +1,4 @@
-##U1: Sign-In
+## Sign-In
 * Preconditions: Valid account
 * Steps:
  1. User enters username and password
