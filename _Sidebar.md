@@ -1,5 +1,5 @@
 **Use cases**
-* [[Use case diagram]]
+* [[Use cases diagram]]
 * [[U1: Sign In]]
 * [[U2: Logout]]
 * [[U3: View user details]]
