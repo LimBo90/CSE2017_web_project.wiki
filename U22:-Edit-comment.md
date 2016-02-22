@@ -1,5 +1,5 @@
-* Extends: Comment on document
-* Preconditions: comment on document by the same logged-in user
+* Extends: Comment on document/page
+* Preconditions: comment on document/page by the same logged-in user
 * Steps:
  1. user request to edit the existing comment by him
  2. user edit the comment and submits the changes to be saved
