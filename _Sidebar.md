@@ -9,5 +9,6 @@
 * [[U7: Delete document]]
 * [[U8: Edit document]]
 * [[U9: Edit user details]]
+* [[U10: Delete user]]
 
 
