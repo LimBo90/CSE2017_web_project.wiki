@@ -2,13 +2,10 @@
 * Extends: Sign-In
 * Preconditions: Logged in user
 * Steps:
- 1. User press add new document button
- 2. System render new document view loading the upload form
- 3. Adding the required file to upload and name for it
- 4. system saves the new document and assign it to the up-loader user
+ 1. User add new document
+ 2. System go to new the upload form
+ 3. Adding the required file to upload
+ 4. submits the form to save the new document
 * Post-conditions: User uploaded new PDF document and saved in database
 * Abnormal Path:
- * If file name not present or not between 8..25 characters
- * If file attachment not present 
- * If description is too long >  125 characters
- * In any of the previous conditions the system re-render the new form with error message explaining the problem   
+ * if attachment file or any of form fields doesn't meet the data validation conditions file will not be saved   
