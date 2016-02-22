@@ -4,7 +4,7 @@
 
 **Use cases**
 * [[Use Case diagram]]
-* [[Use Cases details]]
+* [[UseCases details]]
 
 **Class Diagram**
 * [[Class diagram]]
