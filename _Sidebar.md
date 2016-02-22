@@ -6,6 +6,8 @@
 * [[U4: Add document]]
 * [[U5: View document]]
 * [[U6: Show document details]]
+* [[U7: Delete document]]
+* [[U8: Edit document]]
 * [[U9: Edit user details]]
 
 
