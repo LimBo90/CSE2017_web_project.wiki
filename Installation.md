@@ -5,9 +5,7 @@ Follow the steps below to install and use it:
 2. Run `bundle install` to install the necessary gems
 3. Type `rake db:create:all` to create your databases
 4. Type `rake db:migrate` to create database schema
-5. To activate Mailer, add the gmail email and password in "config/application.yml" (if its not there make one with the same name) like:
-
-`development:`
+5. To activate Mailer, add the gmail email and password in "config/application.yml" (if its not there make one with the same name) like: `development:`
 `GMAIL_USERNAME: 'your-gmail-email'`
 `GMAIL_PASSWORD: 'your-password'`
 
