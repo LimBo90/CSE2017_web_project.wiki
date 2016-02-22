@@ -12,7 +12,11 @@
 * [[U10: Delete user]]
 * [[U11: Like]]
 * [[U12: View page]]
-* [[U13: Comment on document]]
+* [[U13: Comment]]
 * [[U15: Change password]]
+* [[U16: Unlike]]
+* [[U17: Show next page]]
+* [[U18: Show previous page]]
+* [[U22: Edit comment]] 
 
 
