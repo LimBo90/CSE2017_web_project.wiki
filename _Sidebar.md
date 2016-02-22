@@ -3,6 +3,9 @@
 * [[Installation]]
 
 **Use cases**
-* [[Use cases diagram]]
-* [[UseCases details]]
+* [[Use Case diagram]]
+* [[Use Cases details]]
+
+**Class Diagram**
+* [[Class diagram]]
 
