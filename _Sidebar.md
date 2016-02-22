@@ -10,6 +10,9 @@
 * [[U8: Edit document]]
 * [[U9: Edit user details]]
 * [[U10: Delete user]]
+* [[U11: Like document]]
+* [[U12: View page]]
+* [[U13: Comment on document]]
 * [[U15: Change password]]
 
 
