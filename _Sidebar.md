@@ -4,5 +4,5 @@
 
 **Use cases**
 * [[Use cases diagram]]
-* [[UseCases]]
+* [[UseCases details]]
 
