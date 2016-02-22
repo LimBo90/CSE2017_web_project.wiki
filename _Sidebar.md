@@ -1,6 +1,6 @@
 ** Intro **
-*[[Home]]
-*[[Installation]]
+* [[Home]]
+* [[Installation]]
 
 **Use cases**
 * [[Use cases diagram]]
