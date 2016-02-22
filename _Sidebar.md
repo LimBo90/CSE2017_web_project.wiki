@@ -15,8 +15,8 @@
 * [[U13: Comment]]
 * [[U15: Change password]]
 * [[U16: Unlike]]
-* [[U17: Show next page]]
-* [[U18: Show previous page]]
+* [[U17: Show Next page]]
+* [[U18: Show Previous page]]
 * [[U22: Edit comment]] 
-
+* [[U27: Sign Up]]
 
