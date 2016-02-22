@@ -10,5 +10,6 @@ Follow the steps below to install and use it:
 `development:`
 `GMAIL_USERNAME: 'your-gmail-email'`
 `GMAIL_PASSWORD: 'your-password'`
+
 6. Run `rails s` to begin server
 7. Go to localhost:3000 and check if everything is working
